@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Desvita</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 {
+    color: #2E7D32;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #4CAF50, #1B5E20);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    flex-direction: column;
+}
+
+/* FOTO PROFIL */
+.profile {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.profile:hover {
+    transform: scale(1.1);
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: white;
+    color: #2E7D32;
+    border-radius: 25px;
+    margin: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* SECTION */
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+/* ANIMASI */
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.6s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* SKILLS */
+.skills span {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background: #4CAF50;
+    color: white;
+    border-radius: 20px;
+}
+
+/* PROJECT */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 260px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+}
+
+/* CONTACT */
+.contact a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #4CAF50;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: #1B5E20;
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    background: #1B5E20;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        margin-top: 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Desvita</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+
+    <!-- GANTI FOTO DI SINI -->
+    <img src="foto.jpg" class="profile">
+
+    <h1>Halo, Saya Desvita Kilis</h1>
+    <p>Mahasiswa IT |</p>
+
+    <a href="#project" class="btn">Lihat Project</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="hidden">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah mahasiswa Teknik Informatika Politeknik Negeri Manado yang fokus pada pengembangan website dan aplikasi modern.</p>
+</section>
+
+<!-- SKILLS -->
+<section class="hidden">
+    <h2>Skill</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Android</span>
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project" class="hidden">
+    <h2>Project</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Sistem Pengaduan</h3>
+            <p>Web pengaduan masyarakat.</p>
+        </div>
+
+        <div class="card">
+            <h3>Aplikasi Android</h3>
+            <p>Dibuat dengan Android Studio.</p>
+        </div>
+
+        <div class="card">
+            <h3>Website Portofolio</h3>
+            <p>Landing page personal.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact hidden">
+    <h2>Kontak Saya</h2>
+
+    <!-- GANTI DATA DI BAWAH -->
+    <a href="mailto:desvitakilis85@email.com">📧 Email</a>
+
+    <a href="https://wa.me/6285825136200" target="_blank">📱 WhatsApp</a>
+
+    <a href="https://instagram.com/dkilis_" target="_blank">📸 Instagram</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Desvita Portofolio</p>
+</footer>
+
+<!-- SCRIPT ANIMASI -->
+<script>
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
